@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="212" viewBox="0 0 428 212" role="img" aria-label="Radar des jours de la semaine : MON 1039, TUE 799, WED 496, THU 520, FRI 431, SAT 239, SUN 495.">
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="212" viewBox="0 0 428 212" role="img" aria-label="Radar des jours de la semaine : MON 1039, TUE 799, WED 522, THU 520, FRI 431, SAT 239, SUN 495.">
   <title>WEEKDAY RADAR</title>
-  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1039, tue 799, wed 496, thu 520, fri 431, sat 239, sun 495. L'axe va de 0 à 1039. Source : API GraphQL de GitHub, arrêté au 2026-12-16 15:14Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1039, tue 799, wed 522, thu 520, fri 431, sat 239, sun 495. L'axe va de 0 à 1039. Source : API GraphQL de GitHub, arrêté au 2026-12-16 22:58Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -70,17 +70,17 @@
   <line x1="214" y1="122" x2="168.7" y2="85.8" stroke="#1a1d21"/>
   <g class="sweep"><path d="M214 122 L214 64 A58 58 0 0 1 265.7 95.7 Z" fill="url(#beam)"/>
     <line x1="214" y1="122" x2="214" y2="64" stroke="#4dec6a" stroke-width="1" opacity=".7"/></g>
-  <polygon points="214.0,64.0 248.9,94.2 241.0,128.2 226.6,148.2 203.6,143.7 201.0,125.0 192.4,104.8" fill="#00c805" fill-opacity=".22" stroke="#00c805" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="214.0,64.0 248.9,94.2 242.4,128.5 226.6,148.2 203.6,143.7 201.0,125.0 192.4,104.8" fill="#00c805" fill-opacity=".22" stroke="#00c805" stroke-width="1.8" stroke-linejoin="round"/>
   <circle class="vtx" cx="214.0" cy="64.0" r="2.6" fill="#4dec6a" style="animation-delay:0s"/>
   <circle class="vtx" cx="248.9" cy="94.2" r="2.6" fill="#00c805" style="animation-delay:0.25s"/>
-  <circle class="vtx" cx="241.0" cy="128.2" r="2.6" fill="#00c805" style="animation-delay:0.5s"/>
+  <circle class="vtx" cx="242.4" cy="128.5" r="2.6" fill="#00c805" style="animation-delay:0.5s"/>
   <circle class="vtx" cx="226.6" cy="148.2" r="2.6" fill="#00c805" style="animation-delay:0.75s"/>
   <circle class="vtx" cx="203.6" cy="143.7" r="2.6" fill="#00c805" style="animation-delay:1s"/>
   <circle class="vtx" cx="201.0" cy="125.0" r="2.6" fill="#00c805" style="animation-delay:1.25s"/>
   <circle class="vtx" cx="192.4" cy="104.8" r="2.6" fill="#00c805" style="animation-delay:1.5s"/>
   <text x="214.0" y="53.1" class="tiny" text-anchor="middle">MON 1039</text>
   <text x="270.2" y="80.2" class="tiny" text-anchor="start">TUE 799</text>
-  <text x="284.1" y="141.0" class="tiny" text-anchor="start">WED 496</text>
+  <text x="284.1" y="141.0" class="tiny" text-anchor="start">WED 522</text>
   <text x="245.2" y="189.8" class="tiny" text-anchor="start">THU 520</text>
   <text x="182.8" y="189.8" class="tiny" text-anchor="end">FRI 431</text>
   <text x="143.9" y="141.0" class="tiny" text-anchor="end">SAT 239</text>
