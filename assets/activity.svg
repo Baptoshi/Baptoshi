@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="190" viewBox="0 0 428 190" role="img" aria-label="Contributions cumulées sur douze mois : 4666 au total.">
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="190" viewBox="0 0 428 190" role="img" aria-label="Contributions cumulées sur douze mois : 4746 au total.">
   <title>CUMULATIVE CONTRIBUTIONS</title>
-  <desc>La même série, cumulée semaine après semaine, de 0 à 4666. Source : API GraphQL de GitHub, arrêté au 2026-12-23 08:39Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>La même série, cumulée semaine après semaine, de 0 à 4746. Source : API GraphQL de GitHub, arrêté au 2026-12-23 17:08Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -56,13 +56,13 @@
   <line x1="0" y1="42" x2="428" y2="42" stroke="#1a1c1f"/>
   <line x1="20" y1="88.4" x2="408" y2="88.4" stroke="#141619"/>
   <line x1="20" y1="118.7" x2="408" y2="118.7" stroke="#141619"/>
-  <path d="M20.0 150.0 L27.6 149.1 L35.2 149.0 L42.8 148.8 L50.4 148.2 L58.0 142.6 L65.6 141.3 L73.3 141.2 L80.9 136.1 L88.5 134.3 L96.1 132.1 L103.7 130.7 L111.3 130.6 L118.9 130.3 L126.5 129.7 L134.1 129.7 L141.7 129.6 L149.3 128.4 L156.9 128.1 L164.5 128.1 L172.2 128.1 L179.8 128.1 L187.4 124.3 L195.0 123.1 L202.6 122.3 L210.2 122.2 L217.8 121.7 L225.4 120.1 L233.0 120.1 L240.6 119.4 L248.2 118.3 L255.8 118.3 L263.5 118.3 L271.1 118.3 L278.7 117.9 L286.3 117.2 L293.9 115.0 L301.5 114.6 L309.1 114.4 L316.7 114.2 L324.3 113.5 L331.9 112.3 L339.5 112.3 L347.1 112.0 L354.7 109.2 L362.4 102.9 L370.0 97.0 L377.6 90.6 L385.2 85.8 L392.8 76.3 L400.4 68.3 L408.0 58.0 L408.0 150 L20 150 Z" fill="url(#area)"/>
-  <path d="M20.0 150.0 L27.6 149.1 L35.2 149.0 L42.8 148.8 L50.4 148.2 L58.0 142.6 L65.6 141.3 L73.3 141.2 L80.9 136.1 L88.5 134.3 L96.1 132.1 L103.7 130.7 L111.3 130.6 L118.9 130.3 L126.5 129.7 L134.1 129.7 L141.7 129.6 L149.3 128.4 L156.9 128.1 L164.5 128.1 L172.2 128.1 L179.8 128.1 L187.4 124.3 L195.0 123.1 L202.6 122.3 L210.2 122.2 L217.8 121.7 L225.4 120.1 L233.0 120.1 L240.6 119.4 L248.2 118.3 L255.8 118.3 L263.5 118.3 L271.1 118.3 L278.7 117.9 L286.3 117.2 L293.9 115.0 L301.5 114.6 L309.1 114.4 L316.7 114.2 L324.3 113.5 L331.9 112.3 L339.5 112.3 L347.1 112.0 L354.7 109.2 L362.4 102.9 L370.0 97.0 L377.6 90.6 L385.2 85.8 L392.8 76.3 L400.4 68.3 L408.0 58.0" fill="none" stroke="#00c805" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20.0 150.0 L27.6 149.1 L35.2 149.0 L42.8 148.8 L50.4 148.2 L58.0 142.7 L65.6 141.5 L73.3 141.4 L80.9 136.4 L88.5 134.6 L96.1 132.4 L103.7 131.0 L111.3 130.9 L118.9 130.7 L126.5 130.0 L134.1 130.0 L141.7 130.0 L149.3 128.8 L156.9 128.4 L164.5 128.4 L172.2 128.4 L179.8 128.4 L187.4 124.7 L195.0 123.6 L202.6 122.8 L210.2 122.7 L217.8 122.2 L225.4 120.6 L233.0 120.6 L240.6 119.9 L248.2 118.8 L255.8 118.8 L263.5 118.8 L271.1 118.8 L278.7 118.5 L286.3 117.7 L293.9 115.6 L301.5 115.2 L309.1 115.0 L316.7 114.8 L324.3 114.1 L331.9 113.0 L339.5 112.9 L347.1 112.7 L354.7 109.9 L362.4 103.7 L370.0 97.9 L377.6 91.6 L385.2 86.9 L392.8 77.5 L400.4 69.6 L408.0 58.0 L408.0 150 L20 150 Z" fill="url(#area)"/>
+  <path d="M20.0 150.0 L27.6 149.1 L35.2 149.0 L42.8 148.8 L50.4 148.2 L58.0 142.7 L65.6 141.5 L73.3 141.4 L80.9 136.4 L88.5 134.6 L96.1 132.4 L103.7 131.0 L111.3 130.9 L118.9 130.7 L126.5 130.0 L134.1 130.0 L141.7 130.0 L149.3 128.8 L156.9 128.4 L164.5 128.4 L172.2 128.4 L179.8 128.4 L187.4 124.7 L195.0 123.6 L202.6 122.8 L210.2 122.7 L217.8 122.2 L225.4 120.6 L233.0 120.6 L240.6 119.9 L248.2 118.8 L255.8 118.8 L263.5 118.8 L271.1 118.8 L278.7 118.5 L286.3 117.7 L293.9 115.6 L301.5 115.2 L309.1 115.0 L316.7 114.8 L324.3 114.1 L331.9 113.0 L339.5 112.9 L347.1 112.7 L354.7 109.9 L362.4 103.7 L370.0 97.9 L377.6 91.6 L385.2 86.9 L392.8 77.5 L400.4 69.6 L408.0 58.0" fill="none" stroke="#00c805" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
   <rect class="trace" x="20" y="58" width="2" height="92" fill="url(#cursor)"/>
   <circle class="ping" cx="408.0" cy="58.0" r="3" fill="#00c805"/>
   <circle cx="408.0" cy="58.0" r="2.6" fill="#00c805"/>
   <line x1="20" y1="150" x2="408" y2="150" stroke="#2a2d32"/>
   <text x="20" y="165" class="lab">0</text>
-  <text x="408" y="165" class="lab" text-anchor="end">4666</text>
-  <text x="20" y="182" class="foot">172 ACTIVE DAYS · PEAK 518/W</text>
+  <text x="408" y="165" class="lab" text-anchor="end">4746</text>
+  <text x="20" y="182" class="foot">172 ACTIVE DAYS · PEAK 598/W</text>
 </svg>
