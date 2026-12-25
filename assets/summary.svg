@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="870" height="212" viewBox="0 0 870 212" role="img" aria-label="Baptoshi : 5039 contributions sur douze mois, +507 sur sept jours ; 8 merged pr, 5 public repos, 6 languages, 2 stars, 1 forks, 3 followers.">
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="212" viewBox="0 0 870 212" role="img" aria-label="Baptoshi : 5041 contributions sur douze mois, +509 sur sept jours ; 8 merged pr, 5 public repos, 6 languages, 2 stars, 1 forks, 3 followers.">
   <title>Baptoshi — GitHub</title>
-  <desc>5039 contributions sur douze mois (+507 sur sept jours contre les sept précédents), 8 merged pr, 5 public repos, 6 languages, 2 stars, 1 forks, 3 followers. Source : API GraphQL de GitHub, arrêté au 2026-12-25 19:40Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>5041 contributions sur douze mois (+509 sur sept jours contre les sept précédents), 8 merged pr, 5 public repos, 6 languages, 2 stars, 1 forks, 3 followers. Source : API GraphQL de GitHub, arrêté au 2026-12-25 23:49Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -59,11 +59,11 @@
   <circle class="ping" cx="322" cy="28" r="3" fill="#00c805"/>
   <circle class="pulse" cx="322" cy="28" r="3" fill="#00c805"/>
   <text x="332" y="32" class="live">LIVE</text>
-  <text x="850" y="32" class="sub" text-anchor="end">2026-12-25 19:40Z</text>
+  <text x="850" y="32" class="sub" text-anchor="end">2026-12-25 23:49Z</text>
   <line x1="0" y1="58" x2="870" y2="58" stroke="#1a1c1f"/>
-  <text x="20" y="110" class="big">5039</text>
+  <text x="20" y="110" class="big">5041</text>
   <text x="20" y="128" class="lab">CONTRIBUTIONS · TRAILING 12M</text>
-  <text x="20" y="150" class="chg mono">▲ +507 <tspan class="lab">7D VS PRIOR 7D</tspan></text>
+  <text x="20" y="150" class="chg mono">▲ +509 <tspan class="lab">7D VS PRIOR 7D</tspan></text>
   <line x1="440" y1="58" x2="440" y2="162" stroke="#141619"/>
   <line x1="470" y1="91.7" x2="850" y2="91.7" stroke="#141619"/>
   <line x1="470" y1="119.4" x2="850" y2="119.4" stroke="#141619"/>
@@ -76,8 +76,8 @@
     <rect x="506.5" y="122.6" width="5.3" height="25.4" rx="1" fill="url(#bar)"/>
     <rect x="513.8" y="142.2" width="5.3" height="5.8" rx="1" fill="url(#bar)"/>
     <rect x="521.2" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
-    <rect x="528.5" y="124.8" width="5.3" height="23.2" rx="1" fill="url(#bar)"/>
-    <rect x="535.8" y="139.7" width="5.3" height="8.3" rx="1" fill="url(#bar)"/>
+    <rect x="528.5" y="124.9" width="5.3" height="23.1" rx="1" fill="url(#bar)"/>
+    <rect x="535.8" y="139.8" width="5.3" height="8.2" rx="1" fill="url(#bar)"/>
     <rect x="543.1" y="137.7" width="5.3" height="10.3" rx="1" fill="url(#bar)"/>
     <rect x="550.4" y="141.7" width="5.3" height="6.3" rx="1" fill="url(#bar)"/>
     <rect x="557.7" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
@@ -95,7 +95,7 @@
     <rect x="645.4" y="144.4" width="5.3" height="3.6" rx="1" fill="url(#bar)"/>
     <rect x="652.7" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
     <rect x="660.0" y="145.8" width="5.3" height="2.2" rx="1" fill="url(#bar)"/>
-    <rect x="667.3" y="140.5" width="5.3" height="7.5" rx="1" fill="url(#bar)"/>
+    <rect x="667.3" y="140.6" width="5.3" height="7.4" rx="1" fill="url(#bar)"/>
     <rect x="674.6" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
     <rect x="681.9" y="144.8" width="5.3" height="3.2" rx="1" fill="url(#bar)"/>
     <rect x="689.2" y="143.1" width="5.3" height="4.9" rx="1" fill="url(#bar)"/>
@@ -113,18 +113,18 @@
     <rect x="776.9" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
     <rect x="784.2" y="146.0" width="5.3" height="2.0" rx="1" fill="url(#bar)"/>
     <rect x="791.5" y="135.3" width="5.3" height="12.7" rx="1" fill="url(#bar)"/>
-    <rect x="798.8" y="119.0" width="5.3" height="29.0" rx="1" fill="url(#bar)"/>
-    <rect x="806.2" y="121.4" width="5.3" height="26.6" rx="1" fill="url(#bar)"/>
+    <rect x="798.8" y="119.1" width="5.3" height="28.9" rx="1" fill="url(#bar)"/>
+    <rect x="806.2" y="121.5" width="5.3" height="26.5" rx="1" fill="url(#bar)"/>
     <rect x="813.5" y="118.5" width="5.3" height="29.5" rx="1" fill="url(#bar)"/>
     <rect x="820.8" y="126.4" width="5.3" height="21.6" rx="1" fill="url(#bar)"/>
-    <rect x="828.1" y="104.5" width="5.3" height="43.5" rx="1" fill="url(#bar)"/>
-    <rect x="835.4" y="111.5" width="5.3" height="36.5" rx="1" fill="url(#bar)"/>
+    <rect x="828.1" y="104.6" width="5.3" height="43.4" rx="1" fill="url(#bar)"/>
+    <rect x="835.4" y="111.6" width="5.3" height="36.4" rx="1" fill="url(#bar)"/>
     <rect x="842.7" y="68.0" width="5.3" height="80.0" rx="1" fill="url(#bar)"/>
     <rect class="scan" x="470" y="64" width="2" height="84" fill="url(#cursor)"/>
   </g>
   <line x1="470" y1="148" x2="850" y2="148" stroke="#2a2d32"/>
   <text x="470" y="161" class="lab">52W · WEEKLY</text>
-  <text x="850" y="161" class="lab" text-anchor="end">PEAK 891</text>
+  <text x="850" y="161" class="lab" text-anchor="end">PEAK 893</text>
   <line x1="0" y1="172" x2="870" y2="172" stroke="#1a1c1f"/>
   <g>
     <text x="20" y="190" class="key">MERGED PR</text>

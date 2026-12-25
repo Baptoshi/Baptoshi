@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="428" height="212" viewBox="0 0 428 212" role="img" aria-label="Radar des jours de la semaine : MON 1122, TUE 1216, WED 643, THU 763, FRI 539, SAT 250, SUN 506.">
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="212" viewBox="0 0 428 212" role="img" aria-label="Radar des jours de la semaine : MON 1122, TUE 1216, WED 643, THU 763, FRI 541, SAT 250, SUN 506.">
   <title>WEEKDAY RADAR</title>
-  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1122, tue 1216, wed 643, thu 763, fri 539, sat 250, sun 506. L'axe va de 0 à 1216. Source : API GraphQL de GitHub, arrêté au 2026-12-25 19:40Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1122, tue 1216, wed 643, thu 763, fri 541, sat 250, sun 506. L'axe va de 0 à 1216. Source : API GraphQL de GitHub, arrêté au 2026-12-25 23:49Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -82,7 +82,7 @@
   <text x="270.2" y="80.2" class="tiny" text-anchor="start">TUE 1216</text>
   <text x="284.1" y="141.0" class="tiny" text-anchor="start">WED 643</text>
   <text x="245.2" y="189.8" class="tiny" text-anchor="start">THU 763</text>
-  <text x="182.8" y="189.8" class="tiny" text-anchor="end">FRI 539</text>
+  <text x="182.8" y="189.8" class="tiny" text-anchor="end">FRI 541</text>
   <text x="143.9" y="141.0" class="tiny" text-anchor="end">SAT 250</text>
   <text x="157.8" y="80.2" class="tiny" text-anchor="end">SUN 506</text>
   <text x="20" y="202" class="foot">AXIS 0 → 1216 · BUSIEST TUE</text>
