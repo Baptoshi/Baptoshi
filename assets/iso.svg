@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="870" height="221" viewBox="0 0 870 221" role="img" aria-label="L'année en relief : chaque jour est une tuile, sa hauteur vaut ses contributions, jusqu'à 417 en un jour.">
   <title>YEAR IN RELIEF</title>
-  <desc>La même année qu'en matrice, vue en relief : une tuile par jour, la hauteur valant les contributions du jour, pic de 417. 175 jours actifs. Source : API GraphQL de GitHub, arrêté au 2026-12-27 12:56Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>La même année qu'en matrice, vue en relief : une tuile par jour, la hauteur valant les contributions du jour, pic de 417. 175 jours actifs. Source : API GraphQL de GitHub, arrêté au 2026-12-27 18:45Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -758,8 +758,8 @@
   <path d="M821.0 175.7 L834.0 175.7 L834.0 179.6 L821.0 179.6 Z" fill="#062c14"/>
   <path d="M827.0 166.1 L834.0 175.7 L834.0 179.6 L827.0 170.0 Z" fill="#083a1b"/>
   <path class="cellule" style="animation-delay:4.62s" d="M814.0 166.1 L827.0 166.1 L834.0 175.7 L821.0 175.7 Z" fill="#0b4a22"/>
-  <path d="M835.4 176.5 L848.4 176.5 L848.4 179.6 L835.4 179.6 Z" fill="#062c14"/>
-  <path d="M841.4 166.9 L848.4 176.5 L848.4 179.6 L841.4 170.0 Z" fill="#083a1b"/>
-  <path class="cellule" style="animation-delay:0.66s" d="M828.4 166.9 L841.4 166.9 L848.4 176.5 L835.4 176.5 Z" fill="#0b4a22"/>
-  <text x="20" y="205" class="foot">175 ACTIVE DAYS · 5099 CONTRIBUTIONS · 52 WEEKS TO 2026-12-27</text>
+  <path d="M835.4 174.6 L848.4 174.6 L848.4 179.6 L835.4 179.6 Z" fill="#062c14"/>
+  <path d="M841.4 165.0 L848.4 174.6 L848.4 179.6 L841.4 170.0 Z" fill="#083a1b"/>
+  <path class="cellule" style="animation-delay:0.66s" d="M828.4 165.0 L841.4 165.0 L848.4 174.6 L835.4 174.6 Z" fill="#0b4a22"/>
+  <text x="20" y="205" class="foot">175 ACTIVE DAYS · 5123 CONTRIBUTIONS · 52 WEEKS TO 2026-12-27</text>
 </svg>
