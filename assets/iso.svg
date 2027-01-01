@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="870" height="221" viewBox="0 0 870 221" role="img" aria-label="L'année en relief : chaque jour est une tuile, sa hauteur vaut ses contributions, jusqu'à 417 en un jour.">
   <title>YEAR IN RELIEF</title>
-  <desc>La même année qu'en matrice, vue en relief : une tuile par jour, la hauteur valant les contributions du jour, pic de 417. 180 jours actifs. Source : API GraphQL de GitHub, arrêté au 2027-01-01 18:01Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>La même année qu'en matrice, vue en relief : une tuile par jour, la hauteur valant les contributions du jour, pic de 417. 180 jours actifs. Source : API GraphQL de GitHub, arrêté au 2027-01-01 23:26Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
@@ -578,9 +578,9 @@
   <path d="M807.0 147.4 L820.0 147.4 L820.0 157.6 L807.0 157.6 Z" fill="#062c14"/>
   <path d="M813.0 137.8 L820.0 147.4 L820.0 157.6 L813.0 148.0 Z" fill="#083a1b"/>
   <path class="cellule" style="animation-delay:3.96s" d="M800.0 137.8 L813.0 137.8 L820.0 147.4 L807.0 147.4 Z" fill="#0b4a22"/>
-  <path d="M821.4 153.7 L834.4 153.7 L834.4 157.6 L821.4 157.6 Z" fill="#062c14"/>
-  <path d="M827.4 144.1 L834.4 153.7 L834.4 157.6 L827.4 148.0 Z" fill="#083a1b"/>
-  <path class="cellule" style="animation-delay:0s" d="M814.4 144.1 L827.4 144.1 L834.4 153.7 L821.4 153.7 Z" fill="#0b4a22"/>
+  <path d="M821.4 153.5 L834.4 153.5 L834.4 157.6 L821.4 157.6 Z" fill="#062c14"/>
+  <path d="M827.4 143.9 L834.4 153.5 L834.4 157.6 L827.4 148.0 Z" fill="#083a1b"/>
+  <path class="cellule" style="animation-delay:0s" d="M814.4 143.9 L827.4 143.9 L834.4 153.5 L821.4 153.5 Z" fill="#0b4a22"/>
   <path d="M94.0 165.1 L107.0 165.1 L107.0 168.6 L94.0 168.6 Z" fill="#062c14"/>
   <path d="M100.0 155.5 L107.0 165.1 L107.0 168.6 L100.0 159.0 Z" fill="#083a1b"/>
   <path class="cellule" style="animation-delay:1.6500000000000001s" d="M87.0 155.5 L100.0 155.5 L107.0 165.1 L94.0 165.1 Z" fill="#0b4a22"/>
@@ -776,5 +776,5 @@
   <path d="M835.4 173.7 L848.4 173.7 L848.4 179.6 L835.4 179.6 Z" fill="#062c14"/>
   <path d="M841.4 164.1 L848.4 173.7 L848.4 179.6 L841.4 170.0 Z" fill="#083a1b"/>
   <path class="cellule" style="animation-delay:0.66s" d="M828.4 164.1 L841.4 164.1 L848.4 173.7 L835.4 173.7 Z" fill="#0b4a22"/>
-  <text x="20" y="205" class="foot">180 ACTIVE DAYS · 5328 CONTRIBUTIONS · 52 WEEKS TO 2027-01-01</text>
+  <text x="20" y="205" class="foot">180 ACTIVE DAYS · 5331 CONTRIBUTIONS · 52 WEEKS TO 2027-01-01</text>
 </svg>
