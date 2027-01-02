@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="428" height="212" viewBox="0 0 428 212" role="img" aria-label="Radar des jours de la semaine : MON 1177, TUE 1264, WED 695, THU 792, FRI 555, SAT 307, SUN 541.">
   <title>WEEKDAY RADAR</title>
-  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1177, tue 1264, wed 695, thu 792, fri 555, sat 307, sun 541. L'axe va de 0 à 1264. Source : API GraphQL de GitHub, arrêté au 2027-01-01 23:26Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
+  <desc>Les sept jours de la semaine sur sept axes, en contributions sur douze mois : mon 1177, tue 1264, wed 695, thu 792, fri 555, sat 307, sun 541. L'axe va de 0 à 1264. Source : API GraphQL de GitHub, arrêté au 2027-01-02 05:40Z. Dépôts publics seulement, lus en agrégat : ni nom, ni contenu, ni description.</desc>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#00c805"/><stop offset="1" stop-color="#00c805" stop-opacity=".45"/>
